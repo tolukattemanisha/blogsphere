@@ -29,12 +29,12 @@ export default function PostDetail() {
 
       <section className="comments">
         <h2 className="comments__heading">Comments</h2>
-        {(comments || []).map((c) => (
+        {(comments || []).map((card) => (
           <CommentCard
-            key={c.id}
-            name={c.name}
-            email={c.email}
-            body={c.body}
+            key={card.id}
+            name={card.name}
+            email={card.email}
+            body={card.body}
           />
         ))}
       </section>
